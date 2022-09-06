@@ -1,3 +1,3 @@
-https://github.com/
+C:\Users\petca\Documents\CODELOUISVILLEPROJECT\html-css-javascript-getting-started-start\images
 Welcome to the Project wiki!
 We will be updating this momentarily.....
